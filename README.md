@@ -124,3 +124,4 @@ Only if the other app releases the ASIO device. Windows ASIO drivers are typical
 Ardour is developed by the Ardour project and is distributed under the GNU General Public License. Windows builds are provided by the Ardour community. VST is a trademark of Steinberg Media Technologies GmbH. Windows is a trademark of Microsoft Corporation.
 
 <!-- m:ead3d45977 -->
+
